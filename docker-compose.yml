@@ -1,0 +1,11 @@
+services:
+  backend:
+    image: golang:1.22
+    working_dir: /app
+    command: go run ./cmd/server
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/app
+    environment:
+      PORT: "8080"

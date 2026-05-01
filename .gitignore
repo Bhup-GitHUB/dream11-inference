@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Editors/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment/local config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Go build/test artifacts
+bin/
+dist/
+build/
+coverage.out
+*.coverprofile
+*.prof
+*.test
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Local screenshots/exports
+Screenshot*.png
